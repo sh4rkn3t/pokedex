@@ -5,12 +5,11 @@ import { RouterOutlet } from '@angular/router';
   selector: 'poke-root',
   imports: [RouterOutlet],
   template: `
-    <h1>Welcome to {{ title() }}!</h1>
-
+<main class ="containet">
     <router-outlet />
+</main>
   `,
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('pokedex');
 }

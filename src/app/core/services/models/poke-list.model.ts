@@ -2,7 +2,7 @@ import { PokeResult } from "./poke-result.model";
 
 export interface PokeList { 
     count: number;
-    nex: string;
+    next: string;
     previous: String;
     results: PokeResult[];
 }

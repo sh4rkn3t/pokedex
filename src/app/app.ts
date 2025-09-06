@@ -6,7 +6,7 @@ import { RouterOutlet } from '@angular/router';
   selector: 'poke-root',
   imports: [RouterOutlet],
   template: `
-<main class ="containet">
+<main class ="container">
     <router-outlet />
 </main>
   `,

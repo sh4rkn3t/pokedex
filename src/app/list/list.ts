@@ -1,9 +1,10 @@
 import { Component, inject } from '@angular/core';
 import { PokeService } from '../core/services/poke.service';
+import { Card } from './card/card';
 
 @Component({
   selector: 'poke-list',
-  imports: [],
+  imports: [Card],
   template: `
 <h1 class="title">My Pokémon List </h1>
 <div class ="poke-container">
@@ -16,7 +17,7 @@ import { PokeService } from '../core/services/poke.service';
         @let pokeList = pokeListResource.value();
 
         @for (pokeResult of pokeList?.results; track pokeResult) {
-          {{ pokeResult.name }}
+          <poke-card [pokeResult]="pokeResult"/>
         }
 </div>
       }
